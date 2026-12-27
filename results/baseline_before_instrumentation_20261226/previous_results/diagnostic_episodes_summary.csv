@@ -1,0 +1,6 @@
+probable_miss_cause,missed_episode_count
+durée < 1 s,19
+visage absent > 30 %,0
+EAR min toujours au-dessus du seuil,1
+fermeture continue < 1 s,16
+autre,6

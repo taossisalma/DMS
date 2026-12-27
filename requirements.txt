@@ -1,0 +1,10 @@
+mediapipe>=0.10.14
+opencv-python>=4.8
+imageio-ffmpeg>=0.5.1
+numpy
+pandas
+scikit-learn>=1.3
+matplotlib
+joblib
+kagglehub
+pytest>=8.0

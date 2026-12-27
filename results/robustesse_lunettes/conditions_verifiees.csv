@@ -1,0 +1,19 @@
+video,glasses_verified,confidence,evidence,frames_used_s,lighting_metadata,lighting_review
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,no,high,"Aucune monture visible sur les trois vues; yeux et pont nasal visibles.",1.52;9.52;20.00,night,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,no,high,"Aucune monture visible sur les trois vues; yeux et pont nasal visibles.",1.52;11.52;20.00,night,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,no,high,"Aucune monture visible sur les trois vues; yeux visibles sur les vues 1 et 2.",1.52;9.52;18.48,night,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043114_720.mp4,no,high,"Aucune monture visible sur les trois vues; monture absente autour des yeux.",4.32;6.00;11.68,night,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,no,high,"Aucune monture visible; yeux et arête du nez visibles.",3.00;11.52;21.00,night,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042757_720.mp4,no,high,"Aucune monture visible sur les trois vues; yeux et pont nasal visibles.",1.52;11.52;21.52,night,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042762_720.mp4,no,high,"Aucune monture visible; visage sans lunettes sur les vues 2 et 3.",1.52;9.52;19.00,night,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042767_720.mp4,yes,high,"Monture de lunettes clairement visible autour des yeux sur les trois vues.",3.52;11.52;19.52,nuit,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042772_720.mp4,yes,high,"Monture clairement visible sur les vues de face et de profil.",3.00;11.52;19.52,faible,not_assessed
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1043122_720.mp4,no,medium,"Aucune monture visible; faible éclairage et yeux fermés sur plusieurs vues.",1.52;11.52;19.52,night,not_assessed
+DSM_Dataset-HDTV720/Yawning/Female/HDTV720/P1043100_720.mp4,no,high,"Aucune monture visible; yeux et pont nasal visibles sur les vues 1 et 2.",1.52;11.52;19.52,night,not_assessed
+DSM_Dataset-HDTV720/Yawning/Female/HDTV720/P1043110_720.mp4,no,high,"Aucune monture visible; visage dégagé sur les trois vues.",5.04;9.80;14.60,night,not_assessed
+DSM_Dataset-HDTV720/Yawning/Female/HDTV720/P1043116_720.mp4,no,high,"Aucune monture visible; visage dégagé sur les vues 2 et 3.",4.00;8.48;20.00,night,not_assessed
+DSM_Dataset-HDTV720/Yawning/Female/HDTV720/P1043134_720.mp4,no,high,"Aucune monture visible; yeux et pont nasal visibles.",2.00;11.52;19.00,night,not_assessed
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042750_720.mp4,no,high,"Aucune monture visible; visage vu de face sur deux instants.",2.00;9.52;19.52,night,not_assessed
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042754_720.mp4,no,high,"Aucune monture visible; yeux et arête du nez visibles.",1.52;9.52;21.52,night,not_assessed
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042785_720.mp4,no,high,"Aucune monture visible; visage vu de face et de profil.",4.00;11.52;19.00,night,not_assessed
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1043077_720.mp4,yes,high,"Monture de lunettes clairement visible autour des yeux sur les trois vues.",3.00;11.52;19.52,night,not_assessed

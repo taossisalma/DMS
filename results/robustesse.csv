@@ -1,0 +1,9 @@
+glasses,lighting,night_mode,face_detection_rate,precision,recall,mean_delay_s,median_delay_s,false_alerts_per_min,real_fps,status
+no,normal,false,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
+no,normal,true,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
+no,low,false,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
+no,low,true,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
+yes,normal,false,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
+yes,normal,true,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
+yes,low,false,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
+yes,low,true,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"

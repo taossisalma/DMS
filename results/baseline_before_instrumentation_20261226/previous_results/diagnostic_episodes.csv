@@ -1,0 +1,74 @@
+video,episode_start_s,episode_end_s,duration_s,type,detected_current_matching,detected_high_active_in_start_end_plus_5s,face_detection_during_episode_pct,ear_min_episode,ear_threshold_calibrated,mar_max_episode,score_max_episode,max_continuous_eye_closure_s,probable_miss_cause
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,7.8,9.32,1.52,micro-sommeil,non,non,100.0,0.06806,0.2377,0.01096,0.0,0.72,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,18.4,20.0,1.6,micro-sommeil,non,non,78.05,0.06425,0.2377,0.206,0.0,0.52,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,35.84,38.28,2.44,micro-sommeil,non,non,100.0,0.13204,0.2377,0.25635,0.0,0.64,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,43.36,44.24,0.88,micro-sommeil,non,non,78.26,0.07547,0.2377,0.04465,0.0,0.16,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,53.52,55.24,1.72,micro-sommeil,non,non,100.0,0.06109,0.2377,0.08478,0.0,0.72,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,66.12,67.64,1.52,micro-sommeil,non,non,100.0,0.06095,0.2377,0.0202,0.0,0.72,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,83.08,84.32,1.24,micro-sommeil,non,non,100.0,0.06217,0.2377,0.01057,0.0,0.6,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,100.8,101.64,0.84,micro-sommeil,oui,oui,100.0,0.33516,0.2377,0.01004,0.0,0.0,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,104.36,105.0,0.64,micro-sommeil,non,oui,100.0,0.04762,0.2377,0.01124,0.0,0.68,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1042787_720.mp4,123.56,125.2,1.64,micro-sommeil,non,non,100.0,0.29234,0.2377,0.75885,12.5,0.0,EAR min toujours au-dessus du seuil
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,10.2,11.08,0.88,micro-sommeil,non,non,100.0,0.04831,0.20603,0.01233,0.0,0.72,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,17.08,18.56,1.48,micro-sommeil,oui,oui,92.11,0.02923,0.20603,0.01927,65.0,0.96,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,24.96,25.88,0.92,micro-sommeil,oui,oui,100.0,0.06448,0.20603,0.01979,65.0,0.8,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,34.12,34.76,0.64,micro-sommeil,oui,oui,100.0,0.29101,0.20603,0.00658,0.0,0.0,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,36.4,37.72,1.32,micro-sommeil,non,oui,100.0,0.0406,0.20603,0.01519,84.8,1.16,autre
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,42.76,44.04,1.28,micro-sommeil,oui,oui,100.0,0.0777,0.20603,0.02392,87.4,1.12,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,49.96,50.56,0.6,micro-sommeil,non,non,100.0,0.04555,0.20603,0.00736,18.9,0.4,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,56.32,57.6,1.28,micro-sommeil,oui,oui,100.0,0.0588,0.20603,0.00962,84.2,1.32,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,64.12,66.76,2.64,micro-sommeil,oui,oui,100.0,0.06592,0.20603,0.01093,88.3,2.4,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,76.16,77.8,1.64,micro-sommeil,oui,oui,100.0,0.06052,0.20603,0.00851,89.6,1.4,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,82.2,84.72,2.52,micro-sommeil,oui,oui,100.0,0.09684,0.20603,0.01571,95.8,2.12,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,91.24,91.56,0.32,micro-sommeil,non,non,100.0,0.11334,0.20603,0.00821,28.1,0.16,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,96.48,97.96,1.48,micro-sommeil,oui,oui,100.0,0.08303,0.20603,0.01052,92.9,1.24,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,106.24,107.32,1.08,micro-sommeil,oui,oui,100.0,0.12652,0.20603,0.00692,25.1,0.16,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,107.84,110.36,2.52,micro-sommeil,non,oui,98.44,0.06914,0.20603,0.02498,97.9,2.12,autre
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,117.2,119.08,1.88,micro-sommeil,oui,oui,100.0,0.08935,0.20603,0.0087,97.2,1.32,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043067_720.mp4,124.76,128.84,4.08,micro-sommeil,oui,oui,100.0,0.07958,0.20603,0.00942,96.5,1.12,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,29.4,30.36,0.96,micro-sommeil,non,non,52.0,0.07261,0.21555,0.06287,0.0,0.24,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,34.28,34.92,0.64,micro-sommeil,non,non,100.0,0.21138,0.21555,0.07916,0.0,0.04,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,39.84,40.56,0.72,micro-sommeil,non,non,63.16,0.0628,0.21555,0.05525,14.9,0.32,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,46.08,47.24,1.16,micro-sommeil,non,non,73.33,0.03984,0.21555,0.09049,16.4,0.48,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,52.28,53.4,1.12,micro-sommeil,non,non,79.31,0.05593,0.21555,0.06383,15.8,0.68,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,56.8,57.96,1.16,micro-sommeil,non,non,93.33,0.05213,0.21555,0.03374,17.0,0.72,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,63.28,65.0,1.72,micro-sommeil,oui,oui,95.45,0.04782,0.21555,0.07443,83.3,0.88,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,72.04,73.92,1.88,micro-sommeil,oui,oui,97.92,0.05864,0.21555,0.05574,90.6,1.04,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,81.12,82.16,1.04,micro-sommeil,oui,oui,51.85,0.0424,0.21555,0.02348,90.3,0.32,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,87.24,88.88,1.64,micro-sommeil,oui,oui,100.0,0.06577,0.21555,0.05042,94.9,0.68,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,89.96,91.04,1.08,micro-sommeil,oui,oui,100.0,0.03729,0.21555,0.09482,96.9,0.72,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,98.56,99.8,1.24,micro-sommeil,oui,oui,84.38,0.04503,0.21555,0.03458,100.0,0.4,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,104.0,104.96,0.96,micro-sommeil,non,non,100.0,0.04578,0.21555,0.05556,37.2,0.64,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,110.04,111.52,1.48,micro-sommeil,oui,oui,100.0,0.05531,0.21555,0.14539,100.0,1.16,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,116.4,117.8,1.4,micro-sommeil,oui,oui,100.0,0.05725,0.21555,0.12772,100.0,0.92,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,121.28,123.16,1.88,micro-sommeil,oui,oui,100.0,0.05492,0.21555,0.06532,100.0,1.64,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,128.52,129.64,1.12,micro-sommeil,oui,oui,100.0,0.05654,0.21555,0.11127,100.0,0.92,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,133.88,135.44,1.56,micro-sommeil,non,oui,97.5,0.0566,0.21555,0.04505,100.0,0.72,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,139.6,141.04,1.44,micro-sommeil,oui,oui,89.19,0.04514,0.21555,0.04951,100.0,0.8,
+DSM_Dataset-HDTV720/Microsleep/Female/HDTV720/P1043068_720.mp4,144.96,145.76,0.8,micro-sommeil,non,non,100.0,0.04843,0.21555,0.06743,46.0,0.56,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,6.2,7.12,0.92,micro-sommeil,non,non,100.0,0.17985,0.18532,0.00982,0.0,0.04,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,20.6,21.2,0.6,micro-sommeil,non,non,100.0,0.25115,0.18532,0.00704,0.0,0.0,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,26.68,29.8,3.12,micro-sommeil,non,oui,100.0,0.07459,0.18532,0.84994,12.5,0.84,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,31.36,32.56,1.2,micro-sommeil,oui,oui,100.0,0.0539,0.18532,0.02872,77.5,0.6,
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,33.88,37.64,3.76,micro-sommeil,oui,oui,91.58,0.06182,0.18532,0.09656,77.5,1.4,
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,40.04,41.8,1.76,micro-sommeil,non,non,100.0,0.10486,0.18532,0.01723,38.1,0.92,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,47.64,48.8,1.16,micro-sommeil,oui,oui,100.0,0.08535,0.18532,0.01577,100.0,0.96,
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,63.08,64.24,1.16,micro-sommeil,non,non,100.0,0.09208,0.18532,0.0165,38.6,0.12,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,66.28,67.16,0.88,micro-sommeil,non,non,100.0,0.08539,0.18532,0.01129,40.2,0.64,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,71.64,72.52,0.88,micro-sommeil,non,non,100.0,0.07711,0.18532,0.01798,41.3,0.72,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,76.32,77.08,0.76,micro-sommeil,non,oui,100.0,0.0789,0.18532,0.02637,46.5,0.68,durée < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,91.44,92.4,0.96,micro-sommeil,oui,oui,100.0,0.09508,0.18532,0.01297,35.8,0.52,
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,94.04,95.68,1.64,micro-sommeil,non,oui,100.0,0.08652,0.18532,0.01548,97.7,1.16,autre
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,103.28,107.68,4.4,micro-sommeil,non,non,100.0,0.06848,0.18532,0.05836,29.9,0.8,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,108.88,110.72,1.84,micro-sommeil,non,non,100.0,0.09304,0.18532,0.01558,25.5,0.52,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,112.84,114.44,1.6,micro-sommeil,non,non,100.0,0.10718,0.18532,0.01948,30.7,0.68,fermeture continue < 1 s
+DSM_Dataset-HDTV720/Microsleep/Male/HDTV720/P1042756_720.mp4,116.92,117.4,0.48,micro-sommeil,non,non,100.0,0.28151,0.18532,0.01229,32.5,0.0,durée < 1 s
+DSM_Dataset-HDTV720/Yawning/Female/HDTV720/P1043100_720.mp4,15.72,16.44,0.72,bâillement,non,non,100.0,0.19986,0.23474,0.84684,12.5,0.24,durée < 1 s
+DSM_Dataset-HDTV720/Yawning/Female/HDTV720/P1043100_720.mp4,27.0,27.64,0.64,bâillement,non,non,100.0,0.2471,0.23474,0.04912,12.5,0.0,durée < 1 s
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042754_720.mp4,10.04,14.28,4.24,bâillement,oui,oui,100.0,0.07152,0.23901,0.87206,77.5,1.48,
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042754_720.mp4,21.28,25.0,3.72,bâillement,non,non,98.94,0.14299,0.23901,1.07496,25.0,0.56,autre
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042754_720.mp4,37.84,40.76,2.92,bâillement,oui,oui,100.0,0.15596,0.23901,0.90494,100.0,1.36,
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042754_720.mp4,42.12,43.88,1.76,bâillement,oui,oui,100.0,0.11839,0.23901,0.9521,100.0,1.04,
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042785_720.mp4,7.16,9.68,2.52,bâillement,non,non,100.0,0.18109,0.20399,0.43023,12.5,0.12,autre
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042785_720.mp4,19.36,20.4,1.04,bâillement,non,non,100.0,0.08086,0.20399,0.66762,25.0,0.36,autre
+DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042785_720.mp4,27.92,28.44,0.52,bâillement,non,non,100.0,0.19388,0.20399,0.51217,25.0,0.12,durée < 1 s

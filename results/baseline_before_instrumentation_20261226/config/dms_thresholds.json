@@ -1,0 +1,17 @@
+{
+  "calibration_seconds": 5.0,
+  "min_calibration_samples": 30,
+  "perclos_window_seconds": 20.0,
+  "warning_threshold": 25,
+  "high_threshold": 55,
+  "eye_closed_hold_seconds": 0.75,
+  "yawn_hold_seconds": 0.75,
+  "pose_hold_seconds": 2.0,
+  "pose_deviation_degrees": 30,
+  "event_window_seconds": 60.0,
+  "eye_score_max": 60,
+  "yawn_score_max": 20,
+  "pose_score_max": 10,
+  "sound_cooldown_seconds": 5.0,
+  "max_alert_delay_seconds": 5.0
+}
