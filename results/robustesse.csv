@@ -1,8 +1,8 @@
 glasses,lighting,night_mode,videos,episodes,face_detection_rate,precision,recall,mean_delay_s,median_delay_s,false_alerts_per_min,real_fps,status
 no,normal,false,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
 no,normal,true,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
-no,low,false,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
-no,low,true,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
+no,low,false,15,119,0.9875,0.7674,0.5546,1.0679,0.48,1.0841,33.14,Indicatif; night+nuit regroupes (gris 48-61/255); 15 videos / 119 episodes; non independant; P1043122 confiance moyenne; FPS = traitement hors ligne
+no,low,true,15,119,0.9847,0.7143,0.5462,0.9391,0.44,1.4093,20.04,Indicatif; CLAHE actif; night+nuit regroupes; 15 videos / 119 episodes; non independant; FPS = traitement hors ligne
 yes,normal,false,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
 yes,normal,true,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
 yes,low,false,1,15,0.9594202898550724,0.9285714285714286,0.8666666666666667,0.6092307692307687,0.7199999999999989,0.49504950495049505,44.11584506633333,"Descriptif; 1 video, 15 episodes; aucun controle sans lunettes"
