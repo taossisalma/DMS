@@ -1,8 +1,8 @@
-# Validation des seuils DMS
+﻿# Validation des seuils DMS
 
 ## Décision
 
-**Seuils non validés indépendamment.** Le critère provisoire retenu est un rappel d'au moins 0,80. Le résultat le plus récent disponible (`results/confirmed_eye_hold_070_metrics.csv`) donne un rappel de 0,589 pour les alertes fortes et de 0,288 pour le premier avertissement visuel `warning/high`. Les deux résultats échouent au critère. La configuration courante a été choisie après des essais sur ces mêmes vidéos; ces chiffres sont donc des résultats de réglage, pas un test indépendant.
+**Seuils non valides.** Critere provisoire: rappel >= 0,80. Le jeu de reglage historique (73 episodes) avait un rappel de 58,9 %. Une evaluation additionnelle, faite une fois sur 88 episodes de 7 sources brutes et sans modifier les seuils, donne precision 71,4 %, rappel 22,7 %, F1 34,5 %, delai moyen 2,04 s et 0,816 fausse alerte/min. Les identites de sujet ne sont pas verifiees: ce n'est pas une validation independante par personne.
 
 ## Résultats
 
@@ -31,3 +31,12 @@ Les colonnes génériques `alerts`, `precision`, `recall`, etc. désignent le ni
 - Le score actuel donne au bâillement seul au plus 20 points alors que `warning` commence à 25; un bâillement seul ne déclenche donc pas d'avertissement. Modifier ces poids exige un jeu de réglage séparé et un test par personne non vu.
 
 CSV évalué : `results/confirmed_eye_hold_070_metrics.csv`. Les résultats précédents de `results/annotated_video_metrics.csv` correspondent à une configuration antérieure.
+## Evaluation additionnelle apres annotation manuelle
+
+Le CSV `data/annotations_additional.csv` regroupe 138 episodes sur 13 videos. Les 6 demos Salma/Brahim (48 episodes) ne sont pas evaluees ici: les MP4 ont deja l'overlay DMS incruste. Les 7 sources dataset totalisent 90 episodes; deux episodes de P1043089 commencent avant les 3 s de calibration et sont exclus, d'ou 88 episodes evalues.
+
+| Episodes | TP | FP | FN | Precision | Rappel | F1 | Delai moyen | FA/min | FPS traitement | Visage detecte |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 88 | 20 | 8 | 68 | 71,4 % | 22,7 % | 34,5 % | 2,04 s | 0,816 | 45,4 | 99,1 % |
+
+Mesure faite une seule fois, seuils inchanges, sans `--night-mode`. Les identites de sujet ne sont pas confirmees. Les episodes sont simules; ces chiffres ne valident ni une generalisation a de nouvelles personnes ni la fatigue reelle. Le detail est dans `results/validation_annotations_additionnelles.md` et `results/annotated_additional_dataset_metrics.csv`.

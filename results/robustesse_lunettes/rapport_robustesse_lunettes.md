@@ -1,4 +1,4 @@
-# Étude de robustesse aux lunettes
+﻿# Étude de robustesse aux lunettes
 
 ## Périmètre et protocole
 
@@ -30,6 +30,6 @@ Les résultats sont descriptifs, non une évaluation indépendante. Les mêmes d
 
 ## Vidéos exclues pour éclairage non comparable
 
-- `P1042772_720.mp4` (faible) : 15 épisodes non évalués; aucun contrôle sans lunettes dans cette condition.
+- `P1042772_720.mp4` (faible) reste exclu de la comparaison appariée, car aucun contrôle sans lunettes ne partage cette condition. Ses 15 épisodes ont depuis été évalués séparément avec et sans mode nuit; voir `results/robustesse_lowlight_glasses_normal.csv` et `results/robustesse_lowlight_glasses_night_mode.csv`.
 
-Aucune vidéo synthétique ou réelle à faible éclairage n'a été mélangée à ce groupe. `robustesse.csv` et les annotations originales n'ont pas été modifiés.
+P1042772 n'est pas melange au groupe apparie. `robustesse.csv` contient maintenant uniquement les deux mesures descriptives de ce clip; les annotations originales restent inchangees.

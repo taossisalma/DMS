@@ -1,9 +1,9 @@
-glasses,lighting,night_mode,face_detection_rate,precision,recall,mean_delay_s,median_delay_s,false_alerts_per_min,real_fps,status
-no,normal,false,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
-no,normal,true,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
-no,low,false,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
-no,low,true,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
-yes,normal,false,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
-yes,normal,true,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
-yes,low,false,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
-yes,low,true,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,"Annotations absentes"
+glasses,lighting,night_mode,videos,episodes,face_detection_rate,precision,recall,mean_delay_s,median_delay_s,false_alerts_per_min,real_fps,status
+no,normal,false,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
+no,normal,true,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
+no,low,false,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
+no,low,true,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
+yes,normal,false,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
+yes,normal,true,0,0,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON_MESURE,NON MESURE: aucune donnee valide dans cette condition
+yes,low,false,1,15,0.9594202898550724,0.9285714285714286,0.8666666666666667,0.6092307692307687,0.7199999999999989,0.49504950495049505,44.11584506633333,"Descriptif; 1 video, 15 episodes; aucun controle sans lunettes"
+yes,low,true,1,15,0.9407407407407408,0.7647058823529411,0.8666666666666667,0.5476923076923058,0.5199999999999996,1.9801980198019802,29.413480951986543,"Descriptif; 1 video, 15 episodes; aucun controle sans lunettes"
