@@ -5,3 +5,11 @@ __pycache__/
 *.mp4
 *.avi
 *.mov
+*.env
+.env
+.env.*
+kaggle.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

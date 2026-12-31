@@ -78,12 +78,19 @@ def _load_study_data():
         key for key, row in review_by_key.items()
         if row["lighting_metadata"].strip().casefold() == "nuit"
     ]
-    if not night_values or len(nuit_keys) != 1:
-        raise ValueError("Le groupe validé attend des vidéos night et une vidéo nuit.")
-    nuit_value = float(luminance_by_key[nuit_keys[0]]["mean_gray_0_255"])
-    if not min(night_values) <= nuit_value <= max(night_values):
+    if not night_values or not nuit_keys:
+        raise ValueError("Le groupe validé attend des vidéos night et au moins une vidéo nuit.")
+    nuit_values = [
+        float(luminance_by_key[key]["mean_gray_0_255"])
+        for key in nuit_keys
+    ]
+    outside_range = [
+        value for value in nuit_values
+        if not min(night_values) <= value <= max(night_values)
+    ]
+    if outside_range:
         raise ValueError(
-            "La valeur de la vidéo nuit ne se trouve plus dans l'étendue mesurée de night."
+            "Une valeur de vidéo nuit ne se trouve plus dans l'étendue mesurée de night."
         )
 
     selected = {

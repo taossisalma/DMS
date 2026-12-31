@@ -17,3 +17,5 @@ DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042750_720.mp4,no,high,"Aucune montur
 DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042754_720.mp4,no,high,"Aucune monture visible; yeux et arête du nez visibles.",1.52;9.52;21.52,night,not_assessed
 DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1042785_720.mp4,no,high,"Aucune monture visible; visage vu de face et de profil.",4.00;11.52;19.00,night,not_assessed
 DSM_Dataset-HDTV720/Yawning/Male/HDTV720/P1043077_720.mp4,yes,high,"Monture de lunettes clairement visible autour des yeux sur les trois vues.",3.00;11.52;19.52,night,not_assessed
+results/videos_nouvelles/brahim_mode_nuit.mp4,no,high,"Sans lunettes selon la métadonnée de la vidéo annotée.",,nuit,not_assessed
+results/videos_nouvelles/brahim_faible_eclairage.mp4,no,high,"Sans lunettes selon la métadonnée de la vidéo annotée.",,faible,not_assessed

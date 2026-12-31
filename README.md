@@ -204,6 +204,43 @@ data/videos/personne2.mp4,,
 python scripts/evaluate_annotated_videos.py --annotations data/annotations.csv --max-alert-delay 5
 ```
 
+### Étude obligatoire : lunettes et faible éclairage
+Utiliser cette séquence après avoir complété les annotations et les métadonnées de revue :
+
+```powershell
+# 1. Valider les groupes et compter les épisodes sans lancer l'inférence.
+python scripts/evaluate_glasses_robustness.py --plan-only
+
+# 2. Mesurer la luminosité des vidéos retenues.
+python scripts/measure_video_luminance.py
+
+# 3. Évaluer le mode normal et le mode nuit (CLAHE).
+python scripts/evaluate_glasses_robustness.py
+```
+
+Le script exclut les épisodes commençant pendant les 3 secondes de calibration,
+évalue séparément les personnes avec et sans lunettes, puis compare les performances
+avec le prétraitement nuit désactivé et activé. Les sorties sont écrites dans
+`results/robustesse_lunettes/`.
+
+Sorties dans `results/` : `metrics.csv`, `summary.md`, `confusion_matrices.png`, `roc.png`,
+`robustness_f1.png`, `feature_importance.png`. Modèles entraînés dans `models/trained_models.joblib`.
+
+Tests unitaires : `python -m pytest tests -q`.
+Test de fumée sans Kaggle : `python scripts/make_mock_dataset.py` puis `python -m src.compare --no-mediapipe`
+(faux dataset, résultats sans valeur ; supprime `data/dataset/` ensuite).
+
+## Points d'attention pour le rapport
+- **Fuite de données** : DDD n'a pas d'identifiant de sujet, le split est aléatoire. Les frames d'une même personne
+  peuvent être dans train et test, ce qui avantage surtout le RF sur pixels (B). Dis-le explicitement, ou fais un split par sujet si tu peux les regrouper.
+- **Images recadrées** : DDD contient des visages déjà recadrés ; MediaPipe peut en rater certains. Ces cas sont prédits
+  « vigilant » (voir `face_detection_rate`). Analyse aussi les performances sur le sous-ensemble détecté.
+- **Images fixes** : EAR/MAR/pose sont ici calculés image par image. Sur webcam, PERCLOS et la durée des événements
+  (voir l'analyse précédente) apportent une information temporelle que ce benchmark ne mesure pas.
+- **Pose de tête** : vérifie signe et axes des angles sur quelques images (convention de la matrice MediaPipe).
+- **Slug Kaggle** : `KAGGLE_DATASET` dans `src/config.py` ; ajuste-le si le dataset a changé de nom.
+- Ce que « from scratch » signifie ici : modèle entraîné sans poids pré-entraînés (implémentation scikit-learn).
+
 Une alerte compte pour un épisode si elle commence au plus 5 s après son début. Pour comparer avec le mode nuit, relancez avec `--night-mode` et un autre fichier de sortie.
 
 ---
